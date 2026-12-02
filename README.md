@@ -113,6 +113,7 @@
 | [3411-maximum-subarray-with-equal-products](https://github.com/Shreyash721/Leetcode_Solutions/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Shreyash721/Leetcode_Solutions/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Shreyash721/Leetcode_Solutions/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
+| [3534-path-existence-queries-in-a-graph-ii](https://github.com/Shreyash721/Leetcode_Solutions/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [3668-restore-finishing-order](https://github.com/Shreyash721/Leetcode_Solutions/tree/master/3668-restore-finishing-order) |
 | [3731-find-missing-elements](https://github.com/Shreyash721/Leetcode_Solutions/tree/master/3731-find-missing-elements) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Shreyash721/Leetcode_Solutions/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -191,6 +192,7 @@
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/Shreyash721/Leetcode_Solutions/tree/master/2226-maximum-candies-allocated-to-k-children) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/Shreyash721/Leetcode_Solutions/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 | [2540-minimum-common-value](https://github.com/Shreyash721/Leetcode_Solutions/tree/master/2540-minimum-common-value) |
+| [3534-path-existence-queries-in-a-graph-ii](https://github.com/Shreyash721/Leetcode_Solutions/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [3934-smallest-unique-subarray](https://github.com/Shreyash721/Leetcode_Solutions/tree/master/3934-smallest-unique-subarray) |
 ## Divide and Conquer
 |  |
@@ -294,6 +296,7 @@
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Shreyash721/Leetcode_Solutions/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Shreyash721/Leetcode_Solutions/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2540-minimum-common-value](https://github.com/Shreyash721/Leetcode_Solutions/tree/master/2540-minimum-common-value) |
+| [3534-path-existence-queries-in-a-graph-ii](https://github.com/Shreyash721/Leetcode_Solutions/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [3794-reverse-string-prefix](https://github.com/Shreyash721/Leetcode_Solutions/tree/master/3794-reverse-string-prefix) |
 ## Greedy
 |  |
@@ -309,6 +312,7 @@
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Shreyash721/Leetcode_Solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/Shreyash721/Leetcode_Solutions/tree/master/2656-maximum-sum-with-exactly-k-elements) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Shreyash721/Leetcode_Solutions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
+| [3534-path-existence-queries-in-a-graph-ii](https://github.com/Shreyash721/Leetcode_Solutions/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Shreyash721/Leetcode_Solutions/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## String
 |  |
@@ -385,6 +389,7 @@
 | [2154-keep-multiplying-found-values-by-two](https://github.com/Shreyash721/Leetcode_Solutions/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Shreyash721/Leetcode_Solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Shreyash721/Leetcode_Solutions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
+| [3534-path-existence-queries-in-a-graph-ii](https://github.com/Shreyash721/Leetcode_Solutions/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [3731-find-missing-elements](https://github.com/Shreyash721/Leetcode_Solutions/tree/master/3731-find-missing-elements) |
 | [3886-sum-of-sortable-integers](https://github.com/Shreyash721/Leetcode_Solutions/tree/master/3886-sum-of-sortable-integers) |
 ## Stack
@@ -454,6 +459,7 @@
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Shreyash721/Leetcode_Solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Shreyash721/Leetcode_Solutions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Shreyash721/Leetcode_Solutions/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
+| [3534-path-existence-queries-in-a-graph-ii](https://github.com/Shreyash721/Leetcode_Solutions/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Shreyash721/Leetcode_Solutions/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Matrix
 |  |
@@ -478,6 +484,7 @@
 | [2206-divide-array-into-equal-pairs](https://github.com/Shreyash721/Leetcode_Solutions/tree/master/2206-divide-array-into-equal-pairs) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/Shreyash721/Leetcode_Solutions/tree/master/2220-minimum-bit-flips-to-convert-number) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Shreyash721/Leetcode_Solutions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
+| [3534-path-existence-queries-in-a-graph-ii](https://github.com/Shreyash721/Leetcode_Solutions/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Shreyash721/Leetcode_Solutions/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Counting
 |  |
@@ -863,6 +870,7 @@
 |  |
 | ------- |
 | [2076-process-restricted-friend-requests](https://github.com/Shreyash721/Leetcode_Solutions/tree/master/2076-process-restricted-friend-requests) |
+| [3534-path-existence-queries-in-a-graph-ii](https://github.com/Shreyash721/Leetcode_Solutions/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 ## Segment Tree
 |  |
 | ------- |
