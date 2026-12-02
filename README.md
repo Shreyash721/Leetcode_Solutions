@@ -790,6 +790,7 @@
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Shreyash721/Leetcode_Solutions/tree/master/0128-longest-consecutive-sequence) |
+| [2076-process-restricted-friend-requests](https://github.com/Shreyash721/Leetcode_Solutions/tree/master/2076-process-restricted-friend-requests) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -830,4 +831,8 @@
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/Shreyash721/Leetcode_Solutions/tree/master/1201-ugly-number-iii) |
+## Graph Theory
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/Shreyash721/Leetcode_Solutions/tree/master/2076-process-restricted-friend-requests) |
 <!---LeetCode Topics End-->
