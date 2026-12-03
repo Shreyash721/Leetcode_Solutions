@@ -693,6 +693,7 @@
 | [0563-binary-tree-tilt](https://github.com/Shreyash721/Leetcode_Solutions/tree/master/0563-binary-tree-tilt) |
 | [0938-range-sum-of-bst](https://github.com/Shreyash721/Leetcode_Solutions/tree/master/0938-range-sum-of-bst) |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/Shreyash721/Leetcode_Solutions/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Shreyash721/Leetcode_Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/Shreyash721/Leetcode_Solutions/tree/master/1373-maximum-sum-bst-in-binary-tree) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Shreyash721/Leetcode_Solutions/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Breadth-First Search
@@ -709,6 +710,7 @@
 | [0226-invert-binary-tree](https://github.com/Shreyash721/Leetcode_Solutions/tree/master/0226-invert-binary-tree) |
 | [0513-find-bottom-left-tree-value](https://github.com/Shreyash721/Leetcode_Solutions/tree/master/0513-find-bottom-left-tree-value) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/Shreyash721/Leetcode_Solutions/tree/master/0958-check-completeness-of-a-binary-tree) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Shreyash721/Leetcode_Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 ## Binary Tree
 |  |
 | ------- |
@@ -869,6 +871,7 @@
 ## Graph Theory
 |  |
 | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Shreyash721/Leetcode_Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2076-process-restricted-friend-requests](https://github.com/Shreyash721/Leetcode_Solutions/tree/master/2076-process-restricted-friend-requests) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/Shreyash721/Leetcode_Solutions/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 ## Segment Tree
@@ -888,4 +891,12 @@
 |  |
 | ------- |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Shreyash721/Leetcode_Solutions/tree/master/3841-palindromic-path-queries-in-a-tree) |
+## Topological Sort
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Shreyash721/Leetcode_Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Shreyash721/Leetcode_Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 <!---LeetCode Topics End-->
