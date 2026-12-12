@@ -305,6 +305,7 @@
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/Shreyash721/Leetcode_Solutions/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [3794-reverse-string-prefix](https://github.com/Shreyash721/Leetcode_Solutions/tree/master/3794-reverse-string-prefix) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Shreyash721/Leetcode_Solutions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/Shreyash721/Leetcode_Solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Greedy
 |  |
 | ------- |
@@ -373,6 +374,7 @@
 | [3794-reverse-string-prefix](https://github.com/Shreyash721/Leetcode_Solutions/tree/master/3794-reverse-string-prefix) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Shreyash721/Leetcode_Solutions/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Shreyash721/Leetcode_Solutions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/Shreyash721/Leetcode_Solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Sorting
 |  |
 | ------- |
